@@ -5,17 +5,11 @@ public class Main {
 
     public static void main(String[] args) {
 
-        // =========================
         // Create Store
-        // =========================
-
         Store store = new Store();
 
 
-        // =========================
         // Create Users
-        // =========================
-
         User user1 = new User(
                 "Ahmed",
                 "ahmed@gmail.com"
@@ -30,10 +24,7 @@ public class Main {
         store.addUser(user2);
 
 
-        // =========================
         // Create Books
-        // =========================
-
         Book book1 = new Book(
                 "Java Programming",
                 "James Gosling",
@@ -61,10 +52,7 @@ public class Main {
         );
 
 
-        // =========================
         // Create Movies
-        // =========================
-
         Movie movie1 = new Movie(
                 "Inception",
                 "Christopher Nolan",
@@ -90,10 +78,7 @@ public class Main {
         );
 
 
-        // =========================
         // Create Music
-        // =========================
-
         Music music1 = new Music(
                 "Album 1",
                 "Artist A",
@@ -119,10 +104,7 @@ public class Main {
         );
 
 
-        // =========================
         // Add Media to Store
-        // =========================
-
         store.addMedia(book1);
         store.addMedia(novel1);
         store.addMedia(academicBook1);
@@ -136,10 +118,7 @@ public class Main {
         store.addMedia(music3);
 
 
-        // =========================
         // Add Reviews
-        // =========================
-
         novel1.addReview(
                 new Review(
                         "Ahmed",
@@ -165,18 +144,13 @@ public class Main {
         );
 
 
-        // =========================
         // Display Media
-        // =========================
-
         System.out.println("\n========== MEDIA ==========");
 
         store.displayMedia();
 
 
-        // =========================
         // Display Ratings
-        // =========================
 
         System.out.println("\n========== RATINGS ==========");
 
@@ -193,9 +167,7 @@ public class Main {
         );
 
 
-        // =========================
         // Add Media to Shopping Cart
-        // =========================
 
         System.out.println("\n========== SHOPPING CART ==========");
 
@@ -206,9 +178,7 @@ public class Main {
         music1.listen(user1);
 
 
-        // =========================
         // Display Shopping Cart
-        // =========================
 
         System.out.println("\nShopping Cart:");
 
@@ -222,27 +192,21 @@ public class Main {
         }
 
 
-        // =========================
         // Remove Movie from Cart
-        // =========================
 
         System.out.println("\n========== REMOVE FROM CART ==========");
 
         user1.removeFromCart(movie1);
 
 
-        // =========================
         // Checkout
-        // =========================
 
         System.out.println("\n========== CHECKOUT ==========");
 
         user1.checkout();
 
 
-        // =========================
         // Display Purchased Media
-        // =========================
 
         System.out.println("\n========== PURCHASED MEDIA ==========");
 
@@ -256,9 +220,7 @@ public class Main {
         }
 
 
-        // =========================
         // Search for a Book
-        // =========================
 
         System.out.println("\n========== SEARCH BOOK ==========");
 
@@ -275,9 +237,7 @@ public class Main {
         }
 
 
-        // =========================
         // Restock Book
-        // =========================
 
         System.out.println("\n========== RESTOCK ==========");
 
@@ -294,9 +254,7 @@ public class Main {
         );
 
 
-        // =========================
         // Movie Recommendations
-        // =========================
 
         System.out.println("\n========== MOVIE RECOMMENDATIONS ==========");
 
@@ -317,9 +275,7 @@ public class Main {
         }
 
 
-        // =========================
         // Music Playlist
-        // =========================
 
         System.out.println("\n========== MUSIC PLAYLIST ==========");
 
@@ -340,9 +296,7 @@ public class Main {
         }
 
 
-        // =========================
         // Display Users
-        // =========================
 
         System.out.println("\n========== USERS ==========");
 
